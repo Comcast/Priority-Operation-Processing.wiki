@@ -132,6 +132,6 @@ Parallel processing
 
 *   Able to parallel process operations with no waiting dependencies.
 
-Comparison Against Similar technologies
+Product Comparisons
 ========================================
 [Netflix Conductor Comparison](NetflixConductorCompare)

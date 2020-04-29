@@ -1,15 +1,15 @@
-Fission: Fission & Netflix Conductor Comparison
+POP & Netflix Conductor Comparison
 ===============================================
 
 Purpose
 =======
 
-This document is to focus on the problems to consider when building workflow orchestration solutions and identify the differences in products such as Fission and Netflix Conductor.
+This document is to focus on the problems to consider when building workflow orchestration solutions and identify the differences in products such as POP and Netflix Conductor.
 
 Technologies at a Glance
 ========================
 
-Fission
+POP
 -------
 
 *   A workflow orchestration system where the workflow is scheduled as a unit giving resource priority once selected
