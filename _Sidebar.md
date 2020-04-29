@@ -68,3 +68,7 @@ Demo / Examples
 ------------
 [SampleAuthorizer](SampleAuthorizer)\
 [SampleHandler](SampleHandler)
+
+Product Comparison
+-------------------
+[Netflix Conductor](NetflixConductorCompare)
